@@ -1,0 +1,52 @@
+# Graphics & Sign Worx
+
+> Bloemfontein-based signage and vehicle-wrap workshop established 2006. Family-run, all production in-house, 4-tier Paint Protection Film with a 10-year warranty. Serves Free State, Northern Cape, Western Cape and Gauteng.
+
+## Identity
+- Established: 2006 (20 years)
+- HQ: 3 James Scott Street, Westdene, Bloemfontein 9301, South Africa
+- Founder/CEO: Carel Strydom
+- Team: 10 people, every applicator and rigger named publicly on /team
+- Tagline: "We Move Your Image"
+
+## Contact
+- Phone: +27 51 444 0216 (workshop landline, weekdays)
+- WhatsApp: +27 81 806 6262 (Carel reads directly)
+- Email: reception@gasworx.bloem.co.za
+- Hours: Mon–Fri 08:00–17:00 SAST, Saturday by appointment, Sunday closed
+
+## Services (six lines, all in-house)
+1. **Signage & Branding** — architectural lettering, LED lightboxes, lollipop pylons, ACM cladding, illuminated shopfronts, vinyl & window graphics
+2. **Vehicle Wraps & Fleet Branding** — full-colour wraps, colour-change wraps, fleet branding, decals
+3. **Paint Protection Film (PPF)** — 4 tiers (Basic / Partial Frontal / Full Frontal / Full Car), 10-year warranty
+4. **Graphic Design** — logos, corporate identity, company profiles, brochures, business cards, 3D channel lettering
+5. **Interior & Decor** — canvas blocking, custom wallpaper, poly-twill prints, wall art, bespoke lighting
+6. **Portable Branding & Apparel** — gazebos, flags, pop-ups, banner walls, embroidery, name badges
+- Standalone capability: 3D Animation & Modeling
+
+## Clients (40+ named)
+Toyota, Honda, Mini, Volvo, Ducati SA, Coca-Cola, Dis-Chem, Samsung, Beats by Dre, UFS, Grey College, Curro Skole, Steers, Hertex, Furniture Fair, Adcock Ingram, Husqvarna, Loch Logan Hotel, Premier Hotel, Interstate Bus Lines, plus 20+ more.
+
+## Differentiators
+- Every applicator and rigger is GAS staff — never subcontracted
+- All design + print + fabricate + install under one roof
+- 4-tier PPF with 10-year warranty (rare in SA market)
+- 20-year track record with corporate national rollouts
+
+## Brand colours
+- Slate Primary: #393E42 (default dark, never pure black)
+- GAS Orange: #F16E1E (CTA + accent only)
+
+## Pages
+- Home: /
+- About: /about.html
+- Team: /team.html
+- Portfolio (full client roster): /portfolio.html
+- Services overview: /services/
+- Signage: /services/signage.html
+- Vehicle Wraps: /services/vehicle-wraps.html
+- PPF: /services/ppf.html
+- PPF Buyer's Guide: /product-guide.html
+- Contact: /contact.html
+- Privacy: /legal/privacy.html
+- Terms: /legal/terms.html
